@@ -1,0 +1,11 @@
+{
+	"id": "oblestia",
+	"name": "Oblestia",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Caelestia theme integration",
+	"author": "auribuo",
+	"authorUrl": "https://github.com/auribuo",
+	"fundingUrl": "https://github.com/auribuo/oblestia",
+	"isDesktopOnly": true
+}
